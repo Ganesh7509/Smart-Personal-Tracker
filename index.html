@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Finance Manager</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>Smart Finance Manager</header>
+<main>
+<!-- Add Transaction -->
+<section id="transaction-section">
+<h2 class="section-title">Add Transaction</h2>
+<form id="transaction-form">
+    <input type="text" id="title" placeholder="Enter description" required>
+    <input type="number" id="amount" placeholder="Enter amount" required>
+    <select id="type" required>
+        <option value="">Select Type</option>
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+    </select>
+    <button type="submit">Add Transaction</button>
+</form>
+</section>
+
+<!-- Transaction Summary -->
+<section id="transaction-summary">
+<h2 class="section-title">Transaction Summary</h2>
+<div class="card income-card">
+    <div>
+        <span class="icon">💰</span>
+         Income</div>
+        <div id="income">$0</div></div>
+<div class="card expense-card">
+    <div>
+        <span class="icon">💸</span>
+         Expense</div>
+         <div id="expense">$0</div></div>
+<div class="card balance-card"><div><span class="icon">⚖️</span> Balance</div><div id="balance">$0</div></div>
+</section>
+
+<!-- Transaction History -->
+<section id="transaction-history">
+<h2 class="section-title">Transaction History</h2>
+<ul id="transaction-list"></ul>
+</section>
+
+<!-- Transaction Analytics -->
+<section id="transaction-analytics">
+<h2 class="section-title">Transaction Analytics</h2>
+<table>
+<thead>
+<tr><th>Description</th><th>Amount</th><th>Type</th></tr>
+</thead>
+<tbody id="analytics-body"></tbody>
+</table>
+</section>
+
+</main>
+
+<footer>@ 2025 Smart Finance Tracker</footer>
+<script src="script.js"></script>
+</body>
+</html>
